@@ -79,4 +79,4 @@ Measured results are experimental and should be interpreted as trends, not unive
 
 ## License
 
-No license file is currently included. Contact the author before reusing or redistributing this project.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
